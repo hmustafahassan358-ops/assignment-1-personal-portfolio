@@ -1,0 +1,171 @@
+body {
+  background-color: rgb(217 221 226);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  margin: auto;
+  width: 950px;
+}
+
+.header,
+.about,
+.skills,
+.experience,
+.contact,
+.copyright {
+  border-radius: 20px;
+  padding: 20px;
+  background-color: white;
+  margin-top: 20px;
+}
+
+.header {
+  background-color: rgb(24 71 123);
+  color: white;
+  text-align: center;
+}
+
+.about {
+  background-color: white;
+  color: black;
+  height: 200px;
+}
+
+.links-1 {
+  color: white;
+  border-width: 10px;
+  border-radius: 35px;
+  border-color: rgb(255, 255, 255);
+  padding: 5px;
+  background-color: rgb(33, 89, 153);
+  text-decoration: none;
+}
+
+.img-1 {
+  width: 125px;
+  margin-left: 20px;
+  margin-top: 10px;
+  margin-right: 20px;
+  border-radius: 62.5px;
+  float: left;
+}
+
+.about-header,
+.skills-header,
+.experience-header {
+  color: rgb(24, 71, 126);
+}
+
+hr {
+  opacity: 0.4;
+}
+
+b {
+  color: rgb(39, 107, 184);
+}
+
+.p1 {
+  margin-top: 20px;
+}
+
+.p2 {
+  font-size: smaller;
+  font-weight: bold;
+}
+
+button {
+  padding: 10px;
+  color: white;
+  background-color: rgb(33, 100, 177);
+  border-radius: 10px;
+}
+
+.skills-icons {
+  width: 20%;
+  background-color: #fafbfd;
+  padding: 15px;
+  margin: 5px;
+  box-shadow: 0 3px 10px #ddd;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.skills-small-header {
+  color: rgb(39, 107, 184);
+  font-weight: bold;
+}
+
+.clear {
+  clear: both;
+}
+
+.img-2 {
+  width: 70px;
+  margin: 20px 20px 20px 0;
+  border-radius: 20px;
+  color: white;
+  float: left;
+}
+
+
+.senior{
+ background-color: #fafbfd;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 4px solid #28769c;
+    border-radius: 8px; 
+}
+
+.fresh{
+ background-color: #fafbfd;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 4px solid #28769c;
+    border-radius: 8px;
+}
+
+.img-3 {
+  width: 70px;
+  margin: 20px 20px 20px 0;
+  border-radius: 20px;
+  color: white;
+  float: left;
+}
+
+.contact{
+  background-color: rgb(24 71 123);
+  color: white;
+  height: 170px;
+}
+
+.contact-p{
+  margin-bottom: 30px;
+}
+.contact-1 {
+  color: white;
+  border-width: 10px;
+  border-radius: 10px;
+  border-color: rgb(255, 255, 255);
+  padding: 15px;
+  background-color: rgb(33, 89, 153);
+  text-decoration: none;
+  margin-inline: 5px ;
+ 
+}
+
+
+.copyright {
+  background-color: rgb(3, 3, 22);
+  color: white;
+  text-align: center;
+}
+
+.copyright-p {
+  display: inline-block ;
+}
+
+.copyright-a {
+  color: rgb(39, 107, 184);
+  text-decoration: none;
+}
